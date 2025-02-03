@@ -19,12 +19,13 @@ There are no assembly procedures required for this lab since no circuits were re
 
 https://ibb.co/TG9C8kh
 
-  This image shows the resistor being measured using the DMM. 
+This image shows the resistor being measured using the DMM. 
+
 Step 2: Next, we used the Fluke DMM to measure the capacitance of the four given capacitors.
 
 https://ibb.co/ynY4BM9K
 
-  This image shows us using the Fluke DMM to measure the capacitance of an electrolytic capacitor. Our instruments did agree with the expected values except for our last capacitor since the actual value below below the minimum capacitance measurement for the Fluke DMM. The capacitor we were given had an expected value of 22 pico-Farads and the minimum measurement was 300 pico-Farads. Polarity does matter for electrolytic capacitors so we had to ensure our leads were on the corrects legs of the capacitor by placing the positive lead on the longer leg (anode).
+This image shows us using the Fluke DMM to measure the capacitance of an electrolytic capacitor. 
 
 Step 3: After that we began to use the DC Voltage Generator and measured the output for different voltages and different modes using the DMM.
 
@@ -48,6 +49,7 @@ Resistor Values Table
 | Brown Green Brown Gold | 150 | 157.5 | 142.5 | 150 |
 | Orange Orange Red Gold | 3300 | 3465 | 3135 | 3298 |
 | Brown Black Blue Gold | 10 M | 10.5 M | 9.5 M | 10.24 M |
+
 Since resistors do not have polarity, it the leads can be placed on either side. All of our resistors except for one fell within tolerance, so we had to trade one of them out.
 
 The results obtained for Step 2 are recorded in the table below.
@@ -60,6 +62,8 @@ Capacitor Values Table
 | Capacitor 3 | 1 p | 1.1 p | 0.9 p | 1.35 p |
 | Capacitor 4 | 22 p | 23.1 p | 20.9 p | 0.3 n |
 
+Our instruments did agree with the expected values except for our last capacitor since the actual value below below the minimum capacitance measurement for the Fluke DMM. The capacitor we were given had an expected value of 22 pico-Farads and the minimum measurement was 300 pico-Farads. Polarity does matter for electrolytic capacitors so we had to ensure our leads were on the corrects legs of the capacitor by placing the positive lead on the longer leg (anode). Also, due to the construction of breadboards and capacitors we had to measure outside of the breadboard or the capacitor would then be in parallel.
+
 The results obtained for Step 3 are recorded in the table below.
 
 DM Measured Voltage Values Table
@@ -69,8 +73,21 @@ DM Measured Voltage Values Table
 | +7 V | 6.99 V | 5.161 V | 11.85 V | 
 | +12 V | 12.02 V | 5.161 V | 11.85 V | 
 
+The results obtained for Step 4 are recorded in the table below.
+
+O-Scope Measurement Values
+| Method Name | Amplitude | Frequency |
+| ------------- | ------------- | ------------- |
+| Counting Squares | 5.0 V | 4.54 kHz |
+| Using the Movable Cursors | 5.08 V| 4.54 kHz |
+| O-Scope Measurement Features | 5.3 V | 4.51 kHz |
+| Fluke DMM | 3.590 V | 4.511 kHz |
 
 ## Discussion
+
+Discussion Question 1: The DC Voltage Generator and the DMM do agree for the variable voltage output, but not for the other ports. This is because the 12V and 3.3/5.0 V output ports output constant voltage corresponding to their value regardless of the set output value. This leads to the DMM measuring 11.85 V or 5.161 V, even when the output is set to 1.5 or 7 V.
+
+Discussion Question 2: In this case the DMM did agree with the O-Scope measurement for amplitude, but not for voltage. This is because the DMM using RMS or root mean squared for AC signals. This will lead to a slightly lower value when compared to the O-Scope as seen by the table.
 
 ## Conclusion
 
