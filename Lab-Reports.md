@@ -3,21 +3,44 @@
 - 2/3/2025
 - Jacob Crabtree and Rianna Mueller
 ## Project Summary
-The purpose of this lab is to explore and understand different equipment that will be used within the laboratory setting. We measured resistance, capacitance, and voltage using a DMM and O-scope. We used the function generator and DCPS to create current and voltage outputs. We created a repository within github to store all of our lab reports, which are created as a wiki.
+The purpose of this lab is to explore and understand different equipment that will be used within the laboratory setting. We measured resistance, capacitance, and voltage using a DMM and O-scope. We used the function generator and DCPS to create current and voltage outputs. We created a repository within github to store all of our lab reports, which are created as a wiki. These results include our measurements corresponding to the resistors and capacitors we were given, as well as the concepts that were developed throughout the procedure.
 ## Materials
 - 4 resistors
 - 4 capacitors
 ## Assembly Procedures
-
+There are no assembly procedures required for this lab since no circuits were required to be assembled, except for those used to test measurements (See Test Procedures).
 ## Test Equipment
 - Fluke Digital Multimeter (DMM)
 - Function Generator
 - Oscilloscope
 - DC Power Supply
 ## Test Procedure
+  Step 1: First we used the DMM to measure the resistance in each given resistor, these values were then compared to the value we determined by the colored bands.
+
+https://ibb.co/TG9C8kh
+
+  This image shows the resistor being measured using the DMM. 
+Step 2: Next, we used the Fluke DMM to measure the capacitance of the four given capacitors.
+
+https://ibb.co/ynY4BM9K
+
+  This image shows us using the Fluke DMM to measure the capacitance of an electrolytic capacitor. Our instruments did agree with the expected values except for our last capacitor since the actual value below below the minimum capacitance measurement for the Fluke DMM. The capacitor we were given had an expected value of 22 pico-Farads and the minimum measurement was 300 pico-Farads. Polarity does matter for electrolytic capacitors so we had to ensure our leads were on the corrects legs of the capacitor by placing the positive lead on the longer leg (anode).
+
+Step 3: After that we began to use the DC Voltage Generator and measured the output for different voltages and different modes using the DMM.
+
+https://ibb.co/1JXCtMNq
+
+This image shows the shows the DMM being used to measure the output of the voltage generator while in the variable output mode and set to 12V. 
+
+Step 4: Lastly, the DC Voltage Generator was connected to the function generator and used to produce a sine wave. 
+
+https://ibb.co/C59QrP9Z
+
+This image shows the function generated when we connected the resistor DC Voltage generator to the function generator. 
 
 ## Test Results
-The results obtained for step _ above are recorded in the table below.
+The results obtained for Step 1 are recorded in the table below.
+
 Resistor Values Table
 | Resistor Color | Expected Value Ω | Maximum Value Ω | Minimum Value Ω | Measured Value Ω |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -25,8 +48,9 @@ Resistor Values Table
 | Brown Green Brown Gold | 150 | 157.5 | 142.5 | 150 |
 | Orange Orange Red Gold | 3300 | 3465 | 3135 | 3298 |
 | Brown Black Blue Gold | 10 M | 10.5 M | 9.5 M | 10.24 M |
+Since resistors do not have polarity, it the leads can be placed on either side. All of our resistors except for one fell within tolerance, so we had to trade one of them out.
 
-The results obtained for step _ above are recorded in the table below.
+The results obtained for Step 2 are recorded in the table below.
 
 Capacitor Values Table
 | Capacitor Name | Expected Value F | Maximum Value F | Minimum Value F | Measured Value F |
@@ -35,6 +59,15 @@ Capacitor Values Table
 | Capacitor 2 | 1 μ | 1.1 μ | 0.9 μ | 1.1 μ |
 | Capacitor 3 | 1 p | 1.1 p | 0.9 p | 1.35 p |
 | Capacitor 4 | 22 p | 23.1 p | 20.9 p | 0.3 n |
+
+The results obtained for Step 3 are recorded in the table below.
+
+DM Measured Voltage Values Table
+| Set Output Voltage  | Variable Output Port Measurement | 3.3/5.0 V Output Measurement  |12 V Output Measurement | 
+| ------------- | ------------- | ------------- | ------------- | 
+| +1.5 V | 1.502 V | 5.161 V | 11.85 V | 
+| +7 V | 6.99 V | 5.161 V | 11.85 V | 
+| +12 V | 12.02 V | 5.161 V | 11.85 V | 
 
 
 ## Discussion
