@@ -17,25 +17,25 @@ There are no assembly procedures required for this lab since no circuits were re
 ## Test Procedure
   Step 1: First we used the DMM to measure the resistance in each given resistor, these values were then compared to the value we determined by the colored bands.
 
-https://ibb.co/TG9C8kh
+https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%201/Photos/IMG_4154.jpeg
 
 This image shows the resistor being measured using the DMM. 
 
 Step 2: Next, we used the Fluke DMM to measure the capacitance of the four given capacitors.
 
-https://ibb.co/ynY4BM9K
+https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%201/Photos/IMG_4152.jpeg
 
 This image shows us using the Fluke DMM to measure the capacitance of an electrolytic capacitor. 
 
 Step 3: After that we began to use the DC Voltage Generator and measured the output for different voltages and different modes using the DMM.
 
-https://ibb.co/1JXCtMNq
+https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%201/Photos/IMG_4155.jpeg
 
 This image shows the shows the DMM being used to measure the output of the voltage generator while in the variable output mode and set to 12V. 
 
 Step 4: Lastly, the DC Voltage Generator was connected to the function generator and used to produce a sine wave. 
 
-https://ibb.co/C59QrP9Z
+https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%201/Photos/IMG_4156.jpeg
 
 This image shows the function generated when we connected the resistor DC Voltage generator to the function generator. 
 
