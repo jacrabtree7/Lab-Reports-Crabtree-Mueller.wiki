@@ -62,7 +62,7 @@ Capacitor Values Table
 | Capacitor 3 | 1 p | 1.1 p | 0.9 p | 1.35 p |
 | Capacitor 4 | 22 p | 23.1 p | 20.9 p | 0.3 n |
 
-Our instruments did agree with the expected values except for our last capacitor since the actual value below below the minimum capacitance measurement for the Fluke DMM. The capacitor we were given had an expected value of 22 pico-Farads and the minimum measurement was 300 pico-Farads. Polarity does matter for electrolytic capacitors so we had to ensure our leads were on the corrects legs of the capacitor by placing the positive lead on the longer leg (anode). Also, due to the construction of breadboards and capacitors we had to measure outside of the breadboard or the capacitor would then be in parallel.
+Our instruments did agree with the expected values except for our last capacitor since the actual value was below the minimum capacitance measurement for the Fluke DMM. The capacitor we were given had an expected value of 22 pico-Farads and the minimum measurement was 300 pico-Farads. Polarity does matter for electrolytic capacitors so we had to ensure our leads were on the corrects legs of the capacitor by placing the positive lead on the longer leg (anode). Also, due to the construction of breadboards and capacitors we had to measure outside of the breadboard or the capacitor would then be in parallel.
 
 The results obtained for Step 3 are recorded in the table below.
 
@@ -90,6 +90,5 @@ Discussion Question 1: The DC Voltage Generator and the DMM do agree for the var
 Discussion Question 2: In this case the DMM did agree with the O-Scope measurement for amplitude, but not for voltage. This is because the DMM using RMS or root mean squared for AC signals. This will lead to a slightly lower value when compared to the O-Scope as seen by the table.
 
 ## Conclusion
-
-
+Overall, we gained a better understanding of our lab equipment by using the DMM to measure our resistors and capacitors, in which one resistor did fall out of range, so we replaced it. We also refreshed our oscilloscope skills and explored the DC power supply to understand the voltage options. This lab was a great way to learn and refresh knowledge on equipment we will be using the rest of the semester.
 
