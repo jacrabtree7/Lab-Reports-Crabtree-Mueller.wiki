@@ -62,7 +62,7 @@ Resistor 5 Current and Voltage Drop
 |  | Measured | 
 | ------------- | ------------- |
 | VL | 3.515 V |
-| CL | 1.64 mA |
+| IL | 1.64 mA |
 
 **Table 3**
 
