@@ -11,11 +11,12 @@ The purpose of this lab is to explore and understand various electrical laws. Th
 - DC Power Supply
 - Soldering Iron
 ## Methods
-Step 1: First, we used the DMM to ensure the resistance values of all our given resistors. All our resistors were within tolerance so none had to be replaced.
+Step 1: First, we used the DMM to ensure the resistance values of all our given resistors were within tolerance. All our resistors were within tolerance so none had to be replaced.
 
 Step 2: Once resistor values were verified, the soldering iron was used to construct the circuit shown in schematic 1. This included soldering three resistors in series, while also soldering a power and ground cable to the PCB for the DC Power Supply to connect to.
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic1.png)
+Schematic 1
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/Image2.jpeg)
 
@@ -26,6 +27,7 @@ Step 4: Next, we used the DMM to measure the current in the circuit seen in Sche
 Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires.
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic2.png)
+Schematic 2
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/image5.jpeg)
 
@@ -34,6 +36,7 @@ Step 6: After that, measured the voltage drop across and current through R5. Bef
 Step 7: Next, R5 was removed from the circuit we build on the breadboard making our circuit match the schematic shown below.
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic3.png)
+Schematic 3
 
 Step 8: Then, current was measured in series with each resistor still present in the circuit using the DMM. We also checked these measurements by calculating the expected current using the resistances and previously measured voltage drops. Results for this step are found in Table 3.
 
