@@ -33,7 +33,7 @@ Schematic 2
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/image5.jpeg)
 Image 2
 
-Step 6: After that, measured the voltage drop across and current through R5. Before measuring, the output of the DC Power Supply was verified using the DMM (Value measured at 10.02 V). The voltage drop was found by placing the DMM in parallel with the resistor and recording the voltage shown. The current was found by placing the DMM in series with the resistor and recording the current shown. The results for this step are found in Table 2.
+Step 6: After that, we measured the voltage drop across R5 and current through R5. Before measuring, the output of the DC Power Supply was verified using the DMM (Value measured at 10.02 V). The voltage drop was found by placing the DMM in parallel with the resistor and recording the voltage shown. The current was found by placing the DMM in series with the resistor and recording the current shown. The results for this step are found in Table 2.
 
 Step 7: Next, R5 was removed from the circuit we build on the breadboard making our circuit match the schematic shown below.
 
@@ -42,7 +42,7 @@ Schematic 3
 
 Step 8: Then, current was measured in series with each resistor still present in the circuit using the DMM. We also checked these measurements by calculating the expected current using the resistances and previously measured voltage drops. Results for this step are found in Table 3.
 
-Step 9: Next, with R5 still removed we measured the voltage drop across all present resistors using the DMM in parallel. The results for this step are shown in Table 4.
+Step 9: Next, with R5 still removed we measured the voltage drop across all present resistors using the DMM in parallel. We also calculated the voltages using Ohm's Law. The results for this step are shown in Table 4.
 
 Step 10: Lastly, the Thevenin and Norton values for the circuit in Schematic 3 were calculated. These results are shown in Table 5.
 
