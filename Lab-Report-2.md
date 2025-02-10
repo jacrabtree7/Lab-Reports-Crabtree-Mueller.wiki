@@ -17,8 +17,9 @@ Insert Image of measuring resistance
 
 Step 2: Once resistor values were verified, the soldering iron was used to construct the circuit shown in schematic 1. This included soldering three resistors in series, while also soldering a power and ground cable to the PCB for the DC Power Supply to connect to.
 
-Insert Schematic 1
-Insert Image 2
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic1.png)
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/Image2.jpeg)
 
 Step 3: Next we used the DMM to measure the voltage drop across each resistor in the circuit shown in schematic 1. This was done by connecting the DC power supply to the soldered ground and power cables, setting the Power Supply to 10 V DC, and then placing the leads of the DMM in parallel with each resistor to measure the voltage drop. Results for this step are found in Table 1.
 
@@ -30,8 +31,9 @@ Insert Image 4
 
 Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires.
 
-Insert Schematic 2
-Insert Image 5
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic2.png)
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/image5.jpeg)
 
 Step 6: After that, measured the voltage drop across and current through R5. Before measuring, the output of the DC Power Supply was verified using the DMM (Value measured at 10.02 V). The voltage drop was found by placing the DMM in parallel with the resistor and recording the voltage shown. The current was found by placing the DMM in series with the resistor and recording the current shown. The results for this step are found in Table 2.
 
@@ -39,7 +41,7 @@ Insert Image 6
 
 Step 7: Next, R5 was removed from the circuit we build on the breadboard making our circuit match the schematic shown below.
 
-Insert Schematic 3
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic3.png)
 
 Step 8: Then, current was measured in series with each resistor still present in the circuit using the DMM in series with the desired resistor. We also checked these measurements by calculating the expected using the resistances and previously measured voltage drops. Results for this step are found in Table 3.
 
