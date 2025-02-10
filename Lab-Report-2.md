@@ -13,23 +13,25 @@ The purpose of this lab is to explore and understand various electrical laws. Th
 ## Methods
 Step 1: First, we used the DMM to ensure the resistance values of all our given resistors were within tolerance. All our resistors were within tolerance so none had to be replaced.
 
-Step 2: Once resistor values were verified, the soldering iron was used to construct the circuit shown in schematic 1. This included soldering three resistors in series, while also soldering a power and ground cable to the PCB for the DC Power Supply to connect to.
+Step 2: Once resistor values were verified, the soldering iron was used to construct the circuit shown in schematic 1. This included soldering three resistors in series, while also soldering a power and ground cable to the PCB for the DC Power Supply to connect to. The soldering can be seen in Image 1.
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic1.png)
 Schematic 1
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/Image2.jpeg)
+Image 1
 
 Step 3: Next we used the DMM to measure the voltage drop across each resistor in the circuit shown in schematic 1. This was done by connecting the DC power supply to the soldered ground and power cables, setting the Power Supply to 10 V DC, and then placing the leads of the DMM in parallel with each resistor to measure the voltage drop. Results for this step are found in Table 1.
 
 Step 4: Next, we used the DMM to measure the current in the circuit seen in Schematic 1. This was done by placing the DMM in series with the circuit, meaning the positive lead was placed on the end of resistor 3 and the negative lead was placed on the ground lead of the power supply.
 
-Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires.
+Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires. the build circuit is seen in Image 2
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic2.png)
 Schematic 2
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/image5.jpeg)
+Image 2
 
 Step 6: After that, measured the voltage drop across and current through R5. Before measuring, the output of the DC Power Supply was verified using the DMM (Value measured at 10.02 V). The voltage drop was found by placing the DMM in parallel with the resistor and recording the voltage shown. The current was found by placing the DMM in series with the resistor and recording the current shown. The results for this step are found in Table 2.
 
