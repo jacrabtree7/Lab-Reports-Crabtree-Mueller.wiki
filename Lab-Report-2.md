@@ -1,6 +1,6 @@
 # Labratory Report for Lab 2 of BAE305 Spring 2025
 ## Lab 2: For Good Measure: Basic Circuits
-- 2/10/2025
+- 1/29/2025
 - Jacob Crabtree and Rianna Mueller
 ## Project Summary
 The purpose of this lab is to explore and understand various electrical laws. These include Kirchhoff's Voltage Law, Kirchhoff's Current Law, and Ohm's Law. To help us understand these laws, multiple circuits were constructed, both on breadboards and PCB, and used to measure various values, which we could then use to verify the aforementioned electrical laws. Also, we explored Thevenin's and Superposition theorem, which allow circuits to be simplified, making them easier to measure.  Overall, we leaned that Ohm's, Kirchhoff's and Thevenin's theorems and laws are all very useful and important for circuit analysis.
