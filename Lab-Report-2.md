@@ -97,6 +97,13 @@ Thevenin and Norton Values
 ## Discussion
 
 Discussion Question 1: 
+Power Dissipated by resistors
+|  | Power Dissipated, W | 
+| ------------- | ------------- |
+| R1 | (0.51^2)*4700 = 0.00122 |
+| R2 | (0.46^2)*6800 = 0.0014389 |
+| R3 | (0.46^2)*15000 = 0.003174 |
+| R4 | (0.06^2)*220000 = 0.000792 |
 
 Discussion Question 2: 
 
