@@ -64,8 +64,8 @@ Resistor 5 Current and Voltage Drop
 |  | Measured | 
 | ------------- | ------------- |
 | VL | 3.515 V |
-| CL | 1.64 mA |
 | IL | 1.64 mA |
+
 
 **Table 3**
 
@@ -91,17 +91,17 @@ Resistor Voltage Drops
 Thevenin and Norton Values
 | | Calculated |
 | ------------- | ------------- |
-| VTH | x |
-| RTH | x |
-| IN | x |
-| VL | x |
-| IL | x |
+| VTH | VTH = VIn = 12 V |
+| RTH | RTH = 4700 ohms + (1/((1/(6800 ohms + 15000 ohms))+(1/220000 ohms)) = 24530 ohms |
+| IN | IN = VTH / RTH = 9.67 V / 24530 ohms = 0.394 mA |
+| VL | VTH * RL / (RL+RTH) = 12 V * 2200 ohms /(2200 + 24530 ohms) = 0.97 V |
+| IL | IL = 0.97 V / 2200 ohms = 0.441 mA |
 
 ## Discussion
 
 Discussion Question 1: 
 
-Discussion Question 2: 
+Discussion Question 2: ITH will be equal to IL because 
 
 ## Conclusion
 
