@@ -49,50 +49,34 @@ Step 10: Lastly, the Thevenin and Norton values for the circuit in Schematic 3 w
 ## Test Results
 **Part 1, Table 1**
 
-Schematic 1 Circuits Voltage Drops
-| Resistor Value (ohms) | Voltage Drop (V) |
+Schematic 1 Current Values
+| Current Label | Measured Value |
 | ------------- | ------------- |
-| 1000 | 1.215 |
-| 2200 | 2.67 |
-| 5100 | 6.123 |
-
-**Part 2, Table 1**
-
-Resistor 5 Current and Voltage Drop
-|  | Measured | 
-| ------------- | ------------- |
-| VL | 3.515 V |
-| IL | 1.64 mA |
+| I1 | 1.8 mA |
+| I2/I3 | 0.15 mA |
+| I4 | 0 mA |
+| I5/IL | 1.64 mA |
+Add analysis
 
 **Part 2, Table 2**
 
-Current Through Resistors
-| Current  | Measured Currents | Calculated Currents |
+Resistors Voltage Drop
+| Voltage | Measured Magnitude| Calculated Voltages |
 | ------------- | ------------- | ------------- |
-| I1(IR1) | 0.51 mA | 2.33V/4700 ohms = 0.50 mA |
-| I2(IR2) | 0.46 mA | 3.05V/6800 ohms = 0.45 mA |
-| I3(IR4) | 0.06 mA | 9.67V/220000 ohms = 0.04 mA |
+| V1 | 8. 43 V | 4700 ohms * 1.8 mA = 8.46 V |
+| V2 | 1.08 V | 6800 ohms * 0.15 mA = 1.02 V |
+| V3 | 2.42 V | 15000 ohms * 0 mA = 0 V |
+| V4 | 3. 49 V | 2200 ohms * 1.64 mA = 3.608 V | 
+
 
 **Part 2, Table 3**
 
-Resistor Voltage Drops
-| Voltage | Measured Magnitude | Calculated Voltages|
-| ------------- | ------------- | ------------- |
-| V1 | 2.33 V| 0.51 mA * 4700 ohms = 2.397 V |
-| V2 | 3.05 V| 0.46 mA * 6800 ohms = 3.128 V |
-| V3 | 6.63 V | 0.46 mA * 15000 ohms = 6.9 V |
-| V4 = V5 | 9.67 V | 0.06 mA * 220000 ohms = 12.9 V |
-
-**Part 2, Table 4**
-
 Thevenin and Norton Values
-| | Calculated |
-| ------------- | ------------- |
-| VTH | x |
-| RTH | x |
-| IN | x |
-| VL | x |
-| IL | x |
+| | Measured | Calculated |
+| ------------- | ------------- | ------------- |
+| VTH | 9.69 V | x |
+| IN | 2.55 mA | x |
+| RTH | 3820 ohms | x |
 
 ## Discussion
 
@@ -106,7 +90,9 @@ Power Dissipated by resistors
 | R4 | (0.06^2)*220000 = 0.000792 |
 
 Discussion Question 2: 
+Discussion Question 3: 
+Discussion Question 4: 
 
 ## Conclusion
 
-To conclude, through the measurement of various components within series and parallel circuits, we were able to grasp the importance of Kirchhoff's Voltage and Current Laws, as well as Thevenin's theorem. Specifically, we saw that KVL held true within a series circuit when all of our measured voltage drops added up to the supplied voltage of 10 V. This is because within a closed loop in a circuit, the sum of voltage drops across each component must be equal to the supplied voltage. Similarly, we were able to verify Kirchhoff's Current Law which states that current into a junction must equal the current exiting the junction. This was seen with our second circuit in which we observed I3+I2 = I1. Additionally, our study of Thevenin’s Theorem demonstrated how a circuit with many components can be replaced with an equivalent single voltage source and resistor model. This simplification proved effective, as our experimental results closely aligned with theoretical predictions. Overall, this lab reinforced the possible applications of KVL, KCL, and Thevenin’s Theorem in circuit analysis. KVL and KCL provide the foundation for understanding circuit behavior, while Thevenin’s Theorem offers a powerful tool for circuit simplification. Future work could explore additional circuit configurations, including those with dependent sources or AC circuits, to further expand on these concepts.
+To conclude, through the measurement of various components within series and parallel circuits, we were able to grasp the importance of Kirchhoff's Voltage and Current Laws, as well as Thevenin's theorem. Our study of Thevenin’s Theorem demonstrated how a circuit with many components can be replaced with an equivalent single voltage source and resistor model, while Kirchhoff's laws allowed us to study a small portion of the circuit. Overall, this lab reinforced the possible applications of KVL, KCL, and Thevenin’s Theorem in circuit analysis. KVL and KCL provide the foundation for understanding circuit behavior, while Thevenin’s Theorem offers a powerful tool for circuit simplification. Future work could explore additional circuit configurations, including those with dependent sources or AC circuits, to further expand on these concepts.
