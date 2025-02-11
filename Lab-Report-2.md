@@ -62,8 +62,8 @@ Resistors Voltage Drop
 | ------------- | ------------- | ------------- |
 | V1 | 8. 43 V | 4700 ohms * 1.8 mA = 8.46 V |
 | V2 | 1.08 V | 6800 ohms * 0.15 mA = 1.02 V |
-| V3 | 2.42 V | 15000 ohms * 0 mA = 0 V |
-| V4 | 3. 49 V | 2200 ohms * 1.64 mA = 3.608 V | 
+| V3 | 2.42 V | 15000 ohms * 0.15 mA = 2.25 V |
+| V4 | 3. 49 V | 2200 ohms * 0 mA = 0 V | 
 
 **Part 2, Table 3**
 
@@ -84,10 +84,14 @@ Discussion Question 3:
 Power Dissipated by resistors
 |  | Power Dissipated, W | 
 | ------------- | ------------- |
-| R1 | (0.51^2)*4700 = 0.00122 |
-| R2 | (0.46^2)*6800 = 0.0014389 |
-| R3 | (0.46^2)*15000 = 0.003174 |
-| R4 | (0.06^2)*220000 = 0.000792 |
+| R1 | ((1.8 mA)^2)*4700 = 0.0152 W |
+| R2 | ((0.15 mA)^2)*6800 = 0.000153 W |
+| R3 | ((0.15 mA)^2)*15000 = 0.0003375 W |
+| R4 | ((0)^2)*220000 = 0 W |
+| R5 | ((1.64 mA)^2)*2200 = 0.00592 W |
+| Resistor Total | 0.0216 W |
+| Power Supply | P = (V^2) / R = (100 V)^2 / 6680 ohms = |
+The power delivered to the circuit is much larger than the power dissipated.
 
 Discussion Question 4: 
 
