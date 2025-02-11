@@ -115,7 +115,7 @@ Discussion Question 1:
 | 2 | (3.05)(.46mA)=.001403 |
 | 3 | (6.63)(.06mA)=.0003978 |
 
-Power I. = (12V)^2 / 24530 ohms = .0058 W
+Power In = (12V)^2 / 24530 ohms = .0058 W
 
 The calculated total power in will be .0058 W, where the measured power dissipated adds up to .0065 W. There is a slight difference in power, as there is power dissipated in wires and resistors. 
 
