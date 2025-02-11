@@ -63,7 +63,7 @@ Resistors Voltage Drop
 | V1 | 8. 43 V | 4700 ohms * 1.8 mA = 8.46 V |
 | V2 | 1.08 V | 6800 ohms * 0.15 mA = 1.02 V |
 | V3 | 2.42 V | 15000 ohms * 0.15 mA = 2.25 V |
-| V4 | 3. 49 V | 2200 ohms * 0 mA = 0 V | 
+| V4 | 3. 49 V | 220000 ohms * 0 mA = 0 V | 
 
 **Part 2, Table 3**
 
@@ -72,7 +72,7 @@ Thevenin and Norton Values
 | ------------- | ------------- | ------------- |
 | VTH | 9.69 V | x |
 | IN | 2.55 mA | x |
-| RTH | 3820 ohms | x |
+| RTH | 3820 ohms | RTH =  |
 
 ## Discussion
 
@@ -90,8 +90,8 @@ Power Dissipated by resistors
 | R4 | ((0)^2)*220000 = 0 W |
 | R5 | ((1.64 mA)^2)*2200 = 0.00592 W |
 | Resistor Total | 0.0216 W |
-| Power Supply | P = (V^2) / R = (100 V)^2 / 6680 ohms = |
-The power delivered to the circuit is much larger than the power dissipated.
+| Power Supply | P = (V^2) / R = (100 V)^2 / 6680 ohms = 1.5 W |
+The power delivered to the circuit is much larger than the power dissipated. This is because of other variables like the wires consuming power, along with losses associated with the plated within the breadboard.
 
 Discussion Question 4: 
 
