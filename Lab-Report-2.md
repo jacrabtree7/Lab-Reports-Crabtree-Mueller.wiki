@@ -99,9 +99,9 @@ Thevenin and Norton Values
 
 ## Discussion
 
-Discussion Question 1: 
+Discussion Question 1:  
 
-Discussion Question 2: ITH will be equal to IL because 
+Discussion Question 2: ITH will be close to equal to IL because RTH is so much greater than RL. This is because the formula for ITH is VTH/RTH while the formula for IL is VTH/(RTH+RL). Since our RTH is more than ten times greater than our RL, the two currents will be very close to equal. 
 
 ## Conclusion
 
