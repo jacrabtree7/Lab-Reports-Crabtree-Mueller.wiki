@@ -23,9 +23,9 @@ Image 1
 
 Step 3: Next we used the DMM to measure the voltage drop across each resistor in the circuit shown in schematic 1. This was done by connecting the DC power supply to the soldered ground and power cables, setting the Power Supply to 10 V DC, and then placing the leads of the DMM in parallel with each resistor to measure the voltage drop. Results for this step are found in Table 1.
 
-Step 4: Next, we used the DMM to measure the current in the circuit seen in Schematic 1. This was done by placing the DMM in series with the circuit, meaning the positive lead was placed on the end of resistor 3 and the negative lead was placed on the ground lead of the power supply.
+Step 4: Next, we used the DMM to measure the current in the circuit seen in Schematic 1. This was done by placing the DMM in series with the circuit, meaning the positive lead was placed on the end of resistor 3 and the negative lead was placed on the ground lead of the power supply. These values can be found in Table 2.
 
-Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires. the build circuit is seen in Image 2
+Step 5: Next, we built the circuit shown in Schematic 2 on the breadboard using the given resistors and wires. The built circuit is seen in Image 2
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic2.png)
 Schematic 2
@@ -33,18 +33,16 @@ Schematic 2
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/image5.jpeg)
 Image 2
 
-Step 6: After that, we measured the voltage drop across R5 and current through R5. Before measuring, the output of the DC Power Supply was verified using the DMM (Value measured at 10.02 V). The voltage drop was found by placing the DMM in parallel with the resistor and recording the voltage shown. The current was found by placing the DMM in series with the resistor and recording the current shown. The results for this step are found in Table 2.
-
-Step 7: Next, R5 was removed from the circuit we build on the breadboard making our circuit match the schematic shown below.
+Step 6: Next, R5 was removed from the circuit we build on the breadboard making our circuit match the schematic shown below.
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic3.png)
 Schematic 3
 
-Step 8: Then, current was measured in series with each resistor still present in the circuit using the DMM. We also checked these measurements by calculating the expected current using the resistances and previously measured voltage drops. Results for this step are found in Table 3.
+Step 7: Then, we used the DMM to measure the voltage across R4. This value is found in Table 3.
 
-Step 9: Next, with R5 still removed we measured the voltage drop across all present resistors using the DMM in parallel. We also calculated the voltages using Ohm's Law. The results for this step are shown in Table 4.
+Step 8: Next, with R5 still removed we connected the leads of the DMM to the terminals of R4 in order to measure IN, the value of which is found in Table 3.
 
-Step 10: Lastly, the Thevenin and Norton values for the circuit in Schematic 3 were calculated. These results are shown in Table 5.
+Step 9: Lastly, the DC Power supply was disconnected and a wire was used to join the disconnected end of R1 with the disconnected end of r3. With this setup, we then used the DMM to measure the equivalent resistance or RTH for the entire circuit. This value is found in Table 3.
 
 ## Test Results
 **Part 1, Table 1**
@@ -56,7 +54,6 @@ Schematic 1 Current Values
 | I2/I3 | 0.15 mA |
 | I4 | 0 mA |
 | I5/IL | 1.64 mA |
-Add analysis
 
 **Part 2, Table 2**
 
@@ -67,7 +64,6 @@ Resistors Voltage Drop
 | V2 | 1.08 V | 6800 ohms * 0.15 mA = 1.02 V |
 | V3 | 2.42 V | 15000 ohms * 0 mA = 0 V |
 | V4 | 3. 49 V | 2200 ohms * 1.64 mA = 3.608 V | 
-
 
 **Part 2, Table 3**
 
@@ -80,7 +76,11 @@ Thevenin and Norton Values
 
 ## Discussion
 
-Discussion Question 1: 
+Discussion Question 1: According to KCL, the current into a junction will equal the current out of a junction. Using the given schematic and an understanding of KCL, we can conclude that I1 = I2/3 + I4 + I5. If we use the measured values we see they are in agreeance with KCL since 1.8 mA = 0.15 mA + 0 mA + 1.64 mA.
+
+Discussion Question 2: 
+
+Discussion Question 3: 
 Power Dissipated by resistors
 |  | Power Dissipated, W | 
 | ------------- | ------------- |
@@ -89,8 +89,6 @@ Power Dissipated by resistors
 | R3 | (0.46^2)*15000 = 0.003174 |
 | R4 | (0.06^2)*220000 = 0.000792 |
 
-Discussion Question 2: 
-Discussion Question 3: 
 Discussion Question 4: 
 
 ## Conclusion
