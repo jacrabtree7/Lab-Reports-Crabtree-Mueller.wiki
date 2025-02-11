@@ -26,7 +26,7 @@ Step 3: Next we used the DMM to measure the voltage drop across each resistor in
 
 Step 4: Next, we used the DMM to measure the current in the circuit seen in Schematic 1. This was done by placing the DMM in series with the circuit, meaning the positive lead was placed on the end of resistor 3 and the negative lead was placed on the ground lead of the power supply.
 
-Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires. the build circuit is seen in Image 2
+Step 5: Next, we built the circuit shown in Schematic 2 on the prototyping breadboard using the given resistors and wires. the built circuit can be seen in Image 2
 
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%202%20Photos/schematic2.png)
 Schematic 2
@@ -119,7 +119,7 @@ Power In = (12V)^2 / 24530 ohms = .0058 W
 
 The calculated total power in will be .0058 W, where the measured power dissipated adds up to .0065 W. There is a slight difference in power, as there is power dissipated in wires and resistors. 
 
-Discussion Question 2: ITH will be close to equal to IL because RTH is so much greater than RL. This is because the formula for ITH is VTH/RTH while the formula for IL is VTH/(RTH+RL). Since our RTH is more than ten times greater than our RL, the two currents will be very close to equal. 
+Discussion Question 2: ITH will be close to equal to IL because RTH is so much greater than RL. This is because the formula for ITH is VTH/RTH while the formula for IL is VTH/(RTH+RL). Since our RTH is more than ten times greater than our RL, the two currents will be very close to equal. These values are much less than our measured values for IL and VL. This is most likely due to an error in measurements, calculations, or some other form of human error.
 
 ## Conclusion
 
