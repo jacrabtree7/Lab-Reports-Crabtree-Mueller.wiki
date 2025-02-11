@@ -100,12 +100,19 @@ Thevenin and Norton Values
 ## Discussion
 
 Discussion Question 1:  
+**Resistor Power Dissipation**
 |  | Power Dissipated, W | 
 | ------------- | ------------- |
 | R1 | (.51^2)*4700=0.00122247 |
 | R2 | (.46^2)*6800=.0014389 |
 | R3 | (.46^2)*15000=.003174 |
 | R4 | (.06^2)*220000=.000792 |
+**Branch Power Dissipation**
+| Branch | Power Dissipated, W | 
+| ------------- | ------------- |
+| 1 | (2.33)(.51mA)=.0011883 |
+| 2 | (3.05)(.46mA)=.001403 |
+| 3 | (6.63)(.06mA)=.0003978 |
 
 Discussion Question 2: ITH will be close to equal to IL because RTH is so much greater than RL. This is because the formula for ITH is VTH/RTH while the formula for IL is VTH/(RTH+RL). Since our RTH is more than ten times greater than our RL, the two currents will be very close to equal. 
 
