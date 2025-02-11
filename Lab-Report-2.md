@@ -49,7 +49,7 @@ Step 10: Lastly, the Thevenin and Norton values for the circuit in Schematic 3 w
 
 ## Test Results
 
-**Table 1**
+**Part 1, Table 1**
 
 Schematic 1 Circuits Voltage Drops
 | Resistor Value (ohms) | Voltage Drop (V) |
@@ -58,7 +58,7 @@ Schematic 1 Circuits Voltage Drops
 | 2200 | 2.67 |
 | 5100 | 6.123 |
 
-**Table 2**
+**Part 2, Table 1**
 
 Resistor 5 Current and Voltage Drop
 |  | Measured | 
@@ -67,7 +67,7 @@ Resistor 5 Current and Voltage Drop
 | IL | 1.64 mA |
 
 
-**Table 3**
+**Part 2, Table 2**
 
 Current Through Resistors
 | Current  | Measured Currents | Calculated Currents |
@@ -76,7 +76,7 @@ Current Through Resistors
 | I2(IR2) | 0.46 mA | 3.05V/6800 ohms = 0.45 mA |
 | I3(IR4) | 0.06 mA | 9.67V/220000 ohms = 0.04 mA |
 
-**Table 4**
+**Part 2, Table 3**
 
 Resistor Voltage Drops
 | Voltage | Measured Magnitude | Calculated Voltages|
@@ -86,7 +86,7 @@ Resistor Voltage Drops
 | V3 | 6.63 V | 0.46 mA * 15000 ohms = 6.9 V |
 | V4 = V5 | 9.67 V | 0.06 mA * 220000 ohms = 12.9 V |
 
-**Table 5**
+**Part 2, Table 4**
 
 Thevenin and Norton Values
 | | Calculated |
@@ -100,6 +100,12 @@ Thevenin and Norton Values
 ## Discussion
 
 Discussion Question 1:  
+|  | Power Dissipated, W | 
+| ------------- | ------------- |
+| R1 | (.51^2)*4700=0.00122247 |
+| R2 | (.46^2)*6800=.0014389 |
+| R3 | (.46^2)*15000=.003174 |
+| R4 | (.06^2)*220000=.000792 |
 
 Discussion Question 2: ITH will be close to equal to IL because RTH is so much greater than RL. This is because the formula for ITH is VTH/RTH while the formula for IL is VTH/(RTH+RL). Since our RTH is more than ten times greater than our RL, the two currents will be very close to equal. 
 
