@@ -75,6 +75,7 @@ Current Through Resistors
 | I1(IR1) | 0.51 mA | 2.33V/4700 ohms = 0.50 mA |
 | I2(IR2) | 0.46 mA | 3.05V/6800 ohms = 0.45 mA |
 | I3(IR4) | 0.06 mA | 9.67V/220000 ohms = 0.04 mA |
+This verifies KCL because at the junction I1 = I2 + I3. With these measurements, this is verified since 0.50 mA = 0.45 mA + 0.04 mA.
 
 **Part 2, Table 3**
 
@@ -85,6 +86,7 @@ Resistor Voltage Drops
 | V2 | 3.05 V| 0.46 mA * 6800 ohms = 3.128 V |
 | V3 | 6.63 V | 0.46 mA * 15000 ohms = 6.9 V |
 | V4 = V5 | 9.67 V | 0.06 mA * 220000 ohms = 12.9 V |
+This verifies KVL because within the loop, 12-V1-V2-V3 = 0. With these measurements, this is verified since 12 V - 2.33 - 3.05 - 6.63 is approximately zero. Also within the second loop, V4 - V3 - V2 = 0, which is verified since 9.67 - 3.05 - 6.63 V is approximately zero.
 
 **Part 2, Table 4**
 
