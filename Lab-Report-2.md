@@ -107,6 +107,7 @@ Discussion Question 1:
 | R2 | (.46^2)*6800=.0014389 |
 | R3 | (.46^2)*15000=.003174 |
 | R4 | (.06^2)*220000=.000792 |
+
 **Branch Power Dissipation**
 | Branch | Power Dissipated, W | 
 | ------------- | ------------- |
