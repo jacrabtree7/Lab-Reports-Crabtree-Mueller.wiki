@@ -3,7 +3,7 @@
 - 2/5/2025
 - Jacob Crabtree and Rianna Mueller
 ## Project Summary
-The purpose of this lab is to understand the functions and uses of diodes and transistors. In order to accomplish this, a transistor and a switch will be used to control the current running through an LED and a motor. 
+The purpose of this lab is to understand the functions and uses of diodes and transistors. In order to accomplish this, multiple circuits were constructed using not only transistors and diodes, but also visible output devices like LED's and motors. With these visible outputs we were able to adjust the inputs of the circuits built and observe the effects. Overall, we learned that transistors are incredibly important electrical components and have many uses, such as acting as a switch.
 ## Materials and Equipment
 - Fluke Digital Multimeter (DMM)
 - DC Power Supply
@@ -16,15 +16,31 @@ The purpose of this lab is to understand the functions and uses of diodes and tr
 - TIP31C transistor
 ## Methods
 
-Step 1: Use a DMM to verify the resistances of the provided resistors are within the tolerance range. Keep if they are, replace if they are not.
+Step 1: Use a DMM to verify the resistances of the provided resistors are within the tolerance range. Keep if they are, replace if they are not. Results for this step can be found in Table 1.
 
-Step 2: Build the circuit in figure 3 and measure each of the voltages noted within figure 3 with the switch on and off. Also measure the component voltages with the switch both on and off. Record all of these results in a table. Using the voltage measurements, we can find the current for the LED using our measured values of resistances in Ohm's Law.
+Step 2: Build the circuit in Figure 3 and measure each of the voltages noted within Figure 3 with the switch on and off. Also measure the component voltages with the switch both on and off. Record all of these results in a table. Results for this step can be found in Table 2. Using the voltage measurements, we can find the current for the LED using our measured values of resistances in Ohm's Law. The circuit in the "switch on" state can be seen in Image 1.
 
-Step 3: Build the circuit in figure 4 and measure the voltages of the test points and component voltages, taking voltage measurements for both the switch on and off. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law.
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure3.png)Figure 3
 
-Step 4: Build the circuit in figure 5 and adjust the potentiometer to have a dim LED, a midpoint 1, midpoint 2, and bright LED. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values.
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9591.jpg) Image 1
 
-Step 5: Build the circuit in figure 5 and adjust the potentiometer to have a slow motor, a midpoint 1, midpoint 2, and fast motor. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the motor and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values.
+Step 3: Build the circuit in Figure 4 and measure the voltages of the test points and component voltages, taking voltage measurements for both the switch on and off. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. The circuit in the "switch off" state can be seen in Image 2.
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure4.png) Figure 4
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9589.jpg) Image 2
+
+Step 4: Build the circuit in Figure 5 and adjust the potentiometer to have a dim LED, a midpoint 1, midpoint 2, and bright LED. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values. The circuit in the "dim LED" state can be seen in Image 3.
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure5.png) Figure 5
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9588.jpg) Image 3
+
+Step 5: Build the circuit in Figure 5 and adjust the potentiometer to have a slow motor, a midpoint 1, midpoint 2, and fast motor. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the motor and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values. The circuit in the "fast motor" state can be seen in Image 4.
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure6.png) Figure 6
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9590.jpg) Image 4
 
 
 ## Test Results
@@ -34,65 +50,59 @@ Step 5: Build the circuit in figure 5 and adjust the potentiometer to have a slo
 Schematic 1 Circuits Voltage Drops
 | Resistor Nominal Value (ohms) | Actual Value (ohms) |
 | ------------- | ------------- |
-| 270 | . |
-| 1000 | . |
-| 2200 | . |
+| 270 | 264.3 |
+| 1000 | 996 |
+| 2.2 | 2.7 |
 
 **Part 1, Table 2**
 
 Measurements in a circuit with an LED directly connected to a switch
 | Test Point | Voltage - Switch On | Voltage - Switch Off |
 | ------------- | ------------- | ------------- |
-| T2 | V | V |
-| T3 | V | V |
+| T2 | 1.96 V | 4.98 V |
+| T3 | 0 V | 3.52 V |
 | Component | Voltage Across - Switch On | Voltage Across - Switch Off |
-| ------------- | ------------- | ------------- |
-| R1 | V | V |
-| LED1 | V | V |
-| S1 | V | V |
-|  | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
-| ------------- | ------------- | ------------- |
-| LED1 | V | V |
+| R1 | 3.02 V |  0 V |
+| LED1 | 1.972 V | 0.04 V |
+| S1 | 0 V | 3.61 V |
+| | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
+| LED1 | 11.08 mA | 0.01 mA |
 
 **Part 1, Table 3**
 
 Measurements in a circuit with an LED connected through a transistor
 | Test Point | Voltage - Switch On | Voltage - Switch Off |
 | ------------- | ------------- | ------------- |
-| T2 | V | V |
-| T3 | V | V |
-| T5 | V | V |
-| T6 | V | V |
+| T2 | 1.98 V | 4.99 V |
+| T3 | 0.019 V | 3.563 V |
+| T5 | 0.67 V | 0 V |
+| T6 | 5.00 V | 0 V |
 | Component | Voltage Across - Switch On | Voltage Across - Switch Off |
-| ------------- | ------------- | ------------- |
-| R1 | V | V |
-| LED1 | V | V |
-| R2 | V | V |
-| S1 | V | V |
-|  | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
-| ------------- | ------------- | ------------- |
-| LED1 | 0 | 0 |
-| R2 | 0 | 0 |
+| R1 | 2.99 V | 0 V |
+| LED1 | 1.975 V | 0.057 V |
+| R2 | 4.15 V | 0 V |
+| S1 | 0 V | 4.15 V |
+| | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
+| LED1 | 10.61 mA | 0.01 mA |
+| R2 | 4.22 mA | 0.01 mA |
 
 **Part 1, Table 4**
 
 Controlling LED current using a transistor
 | Test Point | Voltage - Dim LED | Voltage - Midpoint 1 | Voltage - Midpoint 2 | Voltage - Bright LED |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| T2 | V | V | V | V |
-| T3 | V | V | V | V |
-| T5 | V | V | V | V | 
-| T6 | V | V | V | V |
+| T2 | 4.90 V | 4.59 V | 2.201 V | 1.99 V |
+| T3 | 4.22 V | 2.69 V | 0.188 V | 0.019 V |
+| T5 | 0.534 V | 0.58 V | 0.61 V | 0.701 V | 
+| T6 | 0.543 V | 0.585 V | 0.727 V | 4.99 V |
 | Component | Voltage Across - Dim LED | Voltage Across - Midpoint 1 | Voltage Across - Midpoint 2 | Voltage Across - Bright LED |
-| ------------- | ------------- | ------------- |------------- |------------- |
-| R1 | V | V | V | V |
-| LED1 | V | V | V | V |
-| R2 | V | V | V | V |
-|  | Current Through - Dim LED | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Bright LED |
-| ------------- | ------------- | ------------- |------------- |------------- |
-| LED1 | 0 | 0 |
-| R2 | 0 | 0 |
-| Gain | 0 | 0 |
+| R1 | 0.075 V | 0.40 V | 2.83 V | 3.00 V |
+| LED1 | 1.69 V | 1.794 V | 1.93 V | 1.977 V |
+| R2 | 0.002 V | 0.014 V | 0.087 V | 4.4 V |
+| | Current Through - Dim LED | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Bright LED |
+| LED1 | 0.29 mA | 1.41 mA | 10.39 mA | 10.97 mA |
+| R2 | 0.02 mA | 0.03 mA | 0.13 mA | 4.27 mA |
+| Gain | 0.029 / 0.03 = 0.97 | 01.41 / 0.03 = 47 | 10.39 / 0.13 =  79.9 | 10.97 / 4.27 = 2.57 |
 
 
 **Part 2, Table 5**
@@ -100,40 +110,22 @@ Controlling LED current using a transistor
 Controlling motor current and speed using a transistor
 | Test Point | Voltage - Dim LED | Voltage - Midpoint 1 | Voltage - Midpoint 2 | Voltage - Bright LED |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| T2 | V | V | V | V |
-| T3 | V | V | V | V |
-| T5 | V | V | V | V | 
+| T2 | 4.88 V | 4.88 V | V | 4.86 V |
+| T3 | 4.10 V | 2.99 V | V | 0.699 V |
+| T5 | 0.642 V | 0.637 V | V | 4.99 V | 
 | T6 | V | V | V | V |
 | Component | Voltage Across - Dim LED | Voltage Across - Midpoint 1 | Voltage Across - Midpoint 2 | Voltage Across - Bright LED |
-| ------------- | ------------- | ------------- |------------- |------------- |
-| R1 | V | V | V | V |
-| M1 | V | V | V | V |
-| R2 | V | V | V | V |
-|  | Current Through - Dim LED | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Bright LED |
-| ------------- | ------------- | ------------- |------------- |------------- |
-| M1 | 0 | 0 |
-| R2 | 0 | 0 |
-| Gain | 0 | 0 |
+| R1 | 0.11 V | 0.12 V | V | 0.162 V |
+| M1 | 1.67 V | 2.36 V | V | 4.71 V |
+| R2 | 0.319 V | 0.370 V | V | 4.82 V |
+| | Current Through - Dim LED | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Bright LED |
+| M1 | 43 mA | 51 mA | 0 | 25 mA |
+| R2 | 0.38 mA | 0.41 mA | 0 | 0.22 mA |
+| Gain | 43 / 0.38 =  113.16 | 51 / 0.41 =  124.39 | 0 | 25 / 0.22 =  113.64 |
 
 
 
 ## Discussion
-
-Discussion Question 1:  
-**Resistor Power Dissipation**
-|  | Power Dissipated, W | 
-| ------------- | ------------- |
-| R1 | (.51^2)*4700=0.00122247 |
-| R2 | (.46^2)*6800=.0014389 |
-| R3 | (.46^2)*15000=.003174 |
-| R4 | (.06^2)*220000=.000792 |
-
-**Branch Power Dissipation**
-| Branch | Power Dissipated, W | 
-| ------------- | ------------- |
-| 1 | (2.33)(.51mA)=.0011883 |
-| 2 | (3.05)(.46mA)=.001403 |
-| 3 | (6.63)(.06mA)=.0003978 |
 
 Part 1 Discussion 1:
 
@@ -145,4 +137,5 @@ Part 2 Discussion 2:
 
 
 ## Conclusion
+This experiment demonstrated the use of a bipolar junction transistor (BJT) as a switch to control current flow through an LED and a motor. When a sufficient base-emitter voltage was applied, the transistor entered saturation mode, allowing maximum current flow through the collector-emitter path to power the load. The results confirm the transistor’s effectiveness as an electronic switch, illustrating its critical role in controlling high-power components with low-power input signals in circuit design.
 
