@@ -140,5 +140,5 @@ Part 2 Discussion 2: The current going through the motor in the fast setting was
 
 
 ## Conclusion
-This experiment demonstrated the use of a bipolar junction transistor (BJT) as a switch to control current flow through an LED and a motor. When a sufficient base-emitter voltage was applied, the transistor entered saturation mode, allowing maximum current flow through the collector-emitter path to power the load. The results confirm the transistor’s effectiveness as an electronic switch, illustrating its critical role in controlling high-power components with low-power input signals in circuit design.
+This experiment demonstrated the use of a bipolar junction transistor (BJT) as a switch to control current flow through an LED and a motor. When a sufficient base-emitter voltage was applied, the transistor entered saturation mode, allowing maximum current flow through the collector-emitter path to power the load. The results confirm the transistor’s effectiveness as an electronic switch, illustrating its critical role in controlling high-power components with low-power input signals in circuit design. It could be suggested this lab be shorter, as it was hard to collect all the necessary data in the given amount of time.
 
