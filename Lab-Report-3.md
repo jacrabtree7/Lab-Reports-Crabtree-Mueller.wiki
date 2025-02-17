@@ -101,9 +101,11 @@ Controlling LED current using a transistor
 | R2 | 0.002 V | 0.014 V | 0.087 V | 4.4 V |
 | | Current Through - Dim LED | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Bright LED |
 | LED1 | 0.29 mA | 1.41 mA | 10.39 mA | 10.97 mA |
-| R2 | 0.02 mA | 0.03 mA | 0.13 mA | 4.27 mA |
-| Gain | 0.029 / 0.03 = 0.97 | 01.41 / 0.03 = 47 | 10.39 / 0.13 =  79.9 | 10.97 / 4.27 = 2.57 |
+| R2 | 0.02 mA | 0.03 mA | 0.13 mA | 0.23 mA |
+| Gain | 0.29 / 0.01 = 30 | 01.41 / 0.03 = 47 | 10.39 / 0.13 =  79.9 | 10.97 / 0.23 = 47.7|
 
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/dimmingledgraph.png)
+This graph shows the relationship between the input voltage and IB, IC, Gain, and VCE. IB values were multiplied by 100 to make the graph easier to understand. The units for IB and IC are mA and the units for VCE is volts.
 
 **Part 2, Table 5**
 
@@ -123,7 +125,8 @@ Controlling motor current and speed using a transistor
 | R2 | 0.38 mA | 0.35 mA | 0.27 mA | 0.22 mA |
 | Gain | 43 / 0.38 =  113.16 | 38 / 0.35 =  108.57 | 31 / 0.27 = 114.81 | 25 / 0.22 =  113.64 |
 
-
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/motorgraph.png)
+This graph shows the relationship between the input voltage and IB, IC, Gain, and VCE. IB values were multiplied by 100 to make the graph easier to understand. The units for IB and IC are mA and the units for VCE is volts.
 
 ## Discussion
 
