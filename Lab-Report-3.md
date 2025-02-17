@@ -46,13 +46,11 @@ Measurements in a circuit with an LED directly connected to a switch
 | T2 | V | V |
 | T3 | V | V |
 | Component | Voltage Across - Switch On | Voltage Across - Switch Off |
-
 | ------------- | ------------- | ------------- |
 | R1 | V | V |
 | LED1 | V | V |
 | S1 | V | V |
 |  | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
-
 | ------------- | ------------- | ------------- |
 | LED1 | V | V |
 
@@ -66,14 +64,12 @@ Measurements in a circuit with an LED connected through a transistor
 | T5 | V | V |
 | T6 | V | V |
 | Component | Voltage Across - Switch On | Voltage Across - Switch Off |
-
 | ------------- | ------------- | ------------- |
 | R1 | V | V |
 | LED1 | V | V |
 | R2 | V | V |
 | S1 | V | V |
 |  | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
-
 | ------------- | ------------- | ------------- |
 | LED1 | 0 | 0 |
 | R2 | 0 | 0 |
