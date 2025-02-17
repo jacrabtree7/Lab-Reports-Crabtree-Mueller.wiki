@@ -16,6 +16,11 @@ The purpose of this lab is to understand the functions and uses of diodes and tr
 - TIP31C transistor
 ## Methods
 
+Step 1: Use a DMM to verify the resistances of the provided resistors are within the tolerance range. Keep if they are, replace if they are not.
+Step 2: Build the circuit in figure 3 and measure each of the voltages noted within figure 3 with the switch on and off. Also measure the component voltages with the switch both on and off. Record all of these results in a table. Using the voltage measurements, we can find the current for the LED using our measured values of resistances in Ohm's Law.
+Step 3: Build the circuit in figure 4 and measure the voltages of the test points and component voltages, taking voltage measurements for both the switch on and off. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law.
+Step 4: Build the circuit in figure 5 and adjust the potentiometer to have a dim LED, a midpoint 1, midpoint 2, and bright LED. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values.
+Step 5: Build the circuit in figure 5 and adjust the potentiometer to have a slow motor, a midpoint 1, midpoint 2, and fast motor. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the motor and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values.
 
 
 ## Test Results
@@ -88,12 +93,14 @@ Discussion Question 1:
 | 2 | (3.05)(.46mA)=.001403 |
 | 3 | (6.63)(.06mA)=.0003978 |
 
-Power In = (12V)^2 / 24530 ohms = .0058 W
+Part 1 Discussion 1:
 
-The calculated total power in will be .0058 W, where the measured power dissipated adds up to .0065 W. There is a slight difference in power, as there is power dissipated in wires and resistors. 
+Part 1 Discussion 2:
 
-Discussion Question 2: ITH will be close to equal to IL because RTH is so much greater than RL. This is because the formula for ITH is VTH/RTH while the formula for IL is VTH/(RTH+RL). Since our RTH is more than ten times greater than our RL, the two currents will be very close to equal. These values are much less than our measured values for IL and VL. This is most likely due to an error in measurements, calculations, or some other form of human error.
+Part 2 Discussion 1:
+
+Part 2 Discussion 2:
+
 
 ## Conclusion
 
-To conclude, through the measurement of various components within series and parallel circuits, we were able to grasp the importance of Kirchhoff's Voltage and Current Laws, as well as Thevenin's theorem. Our study of Thevenin’s Theorem demonstrated how a circuit with many components can be replaced with an equivalent single voltage source and resistor model, while Kirchhoff's laws allowed us to study a small portion of the circuit. Overall, this lab reinforced the possible applications of KVL, KCL, and Thevenin’s Theorem in circuit analysis. KVL and KCL provide the foundation for understanding circuit behavior, while Thevenin’s Theorem offers a powerful tool for circuit simplification. Future work could explore additional circuit configurations, including those with dependent sources or AC circuits, to further expand on these concepts.
