@@ -83,7 +83,7 @@ Measurements in a circuit with an LED connected through a transistor
 | R2 | 4.15 V | 0 V |
 | S1 | 0 V | 4.15 V |
 | | Current Through - Switch On (Ohms) | Current Through - Switch Off (Ohms) |
-| LED1 | 10.61 mA | 0.01 mA |
+| LED1 | 10.99 mA | 0.01 mA |
 | R2 | 4.22 mA | 0.01 mA |
 
 **Part 1, Table 4**
@@ -108,32 +108,32 @@ Controlling LED current using a transistor
 **Part 2, Table 5**
 
 Controlling motor current and speed using a transistor
-| Test Point | Voltage - Dim LED | Voltage - Midpoint 1 | Voltage - Midpoint 2 | Voltage - Bright LED |
+| Test Point | Voltage - Slow Motor | Voltage - Midpoint 1 | Voltage - Midpoint 2 | Voltage - Fast Motor |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| T2 | 4.88 V | 4.88 V | V | 4.86 V |
-| T3 | 4.10 V | 2.99 V | V | 0.699 V |
-| T5 | 0.642 V | 0.637 V | V | 4.99 V | 
-| T6 | V | V | V | V |
-| Component | Voltage Across - Dim LED | Voltage Across - Midpoint 1 | Voltage Across - Midpoint 2 | Voltage Across - Bright LED |
-| R1 | 0.11 V | 0.12 V | V | 0.162 V |
-| M1 | 1.67 V | 2.36 V | V | 4.71 V |
-| R2 | 0.319 V | 0.370 V | V | 4.82 V |
-| | Current Through - Dim LED | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Bright LED |
-| M1 | 43 mA | 51 mA | 0 | 25 mA |
-| R2 | 0.38 mA | 0.41 mA | 0 | 0.22 mA |
-| Gain | 43 / 0.38 =  113.16 | 51 / 0.41 =  124.39 | 0 | 25 / 0.22 =  113.64 |
+| T2 | 4.88 V | 4.88 V | 4.86 V | 4.86 V |
+| T3 | 4.10 V | 2.99 V | 1.24 V | 0.699 V |
+| T5 | 0.642 V | 0.669 V | 0.678 V | 0.702 V | 
+| T6 | 0.95 V | 1. 32 V | 2.41 V | 4. 99 V |
+| Component | Voltage Across - Slow Motor | Voltage Across - Midpoint 1 | Voltage Across - Midpoint 2 | Voltage Across - Fast Motor |
+| R1 | 0.11 V | 0.12 V | 0.14 V | 0.162 V |
+| M1 | 1.67 V | 2.36 V | 3.73 V | 4.71 V |
+| R2 | 0.319 V | 0.370 V | 0.39 V | 4.82 V |
+| | Current Through - Slow Motor | Current Through - Midpoint 1 | Current Through - Midpoint 2 | Current Through - Fast Motor |
+| M1 | 43 mA | 38 mA | 31 mA | 25 mA |
+| R2 | 0.38 mA | 0.35 mA | 0.27 mA | 0.22 mA |
+| Gain | 43 / 0.38 =  113.16 | 38 / 0.35 =  108.57 | 31 / 0.27 = 114.81 | 25 / 0.22 =  113.64 |
 
 
 
 ## Discussion
 
-Part 1 Discussion 1:
+Part 1 Discussion 1: For circuit 1, the current through the LED was 11.08 mA, while the current through the LED for circuit 2 was 10.99 mA. The currents are expected to be the same since the switch and the transistor are effectively doing the same thing, however the small drop can be explained by the voltage drop caused by the transistor.
 
-Part 1 Discussion 2:
+Part 1 Discussion 2: The voltage drop across the transistor when the LED is on was 0.019 V. Since 0.019 is much less than the maximum voltage drop of 1.2 V, we can certainly say that we are in the saturation region. As the voltage into the base increases up to the saturation max, more current will flow from the collector to the emitter, meaning as voltage at the base is increased, current through the collector will also increase.
 
-Part 2 Discussion 1:
+Part 2 Discussion 1: The voltage drop across the transistor when the motor was in the fast setting was 0.699 V. This much greater than the VCE of the circuit that drove LED. However, it is still less than the saturation max of 1.2 V, meaning the transistor is operating within the saturation region.
 
-Part 2 Discussion 2:
+Part 2 Discussion 2: The current going through the motor in the fast setting was 25 mA, compared to 11.08 mA for the LED. Since 25 > 11.08 and the switch was barely able to accommodate the LED, the transistor's gain is required for the motor to function in this current circuit.
 
 
 ## Conclusion
