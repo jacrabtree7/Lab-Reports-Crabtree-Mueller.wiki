@@ -17,9 +17,13 @@ The purpose of this lab is to understand the functions and uses of diodes and tr
 ## Methods
 
 Step 1: Use a DMM to verify the resistances of the provided resistors are within the tolerance range. Keep if they are, replace if they are not.
+
 Step 2: Build the circuit in figure 3 and measure each of the voltages noted within figure 3 with the switch on and off. Also measure the component voltages with the switch both on and off. Record all of these results in a table. Using the voltage measurements, we can find the current for the LED using our measured values of resistances in Ohm's Law.
+
 Step 3: Build the circuit in figure 4 and measure the voltages of the test points and component voltages, taking voltage measurements for both the switch on and off. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law.
+
 Step 4: Build the circuit in figure 5 and adjust the potentiometer to have a dim LED, a midpoint 1, midpoint 2, and bright LED. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values.
+
 Step 5: Build the circuit in figure 5 and adjust the potentiometer to have a slow motor, a midpoint 1, midpoint 2, and fast motor. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the motor and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values.
 
 
