@@ -1,46 +1,30 @@
-# Labratory Report for Lab 3 of BAE305 Spring 2025
-## Lab 3: Transistors as Switches
-- 2/5/2025
+# Labratory Report for Lab 4 of BAE305 Spring 2025
+## Lab 4 - Go Big: Operational Amplifiers
+- 2/12/2025
 - Jacob Crabtree and Rianna Mueller
 ## Project Summary
-The purpose of this lab is to understand the functions and uses of diodes and transistors. In order to accomplish this, multiple circuits were constructed using not only transistors and diodes, but also visible output devices like LED's and motors. With these visible outputs we were able to adjust the inputs of the circuits built and observe the effects. Overall, we learned that transistors are incredibly important electrical components and have many uses, such as acting as a switch.
+The purpose of this lab is to learn how to build circuits using operational amplifiers in order to understand the functionality of the amplifiers. We will build circuits of low, medium, and high gain, as well as integrating and differentiating circuits to observe the different functions of the circuits and how each amplifying circuit effects the voltage gain.
 ## Materials and Equipment
-- Fluke Digital Multimeter (DMM)
-- DC Power Supply
-- 3 resistors (2.2Ω, 270Ω, 1kΩ)
-- LED
-- Sliding Switch
-- Electric Motor
-- NTE 125 Diode
-- 1kΩ trimmer potentiometer
-- TIP31C transistor
+- Bread Board 
+- Two DC Power supplies 
+- Digital Multimeter 
+- Function Generator 
+- Oscilloscope 
+- Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, two 68 kΩ, 150 kΩ, 270 kΩ, 330 kΩ, 1.5 MΩ 
+- Capacitors: 1nF and 100 nF 
+- LM741 Op Amp 
+- 1 kΩ trimmer potentiometer
 ## Methods
 
 Step 1: Use a DMM to verify the resistances of the provided resistors are within the tolerance range. Keep if they are, replace if they are not. Results for this step can be found in Table 1.
 
 Step 2: Build the circuit in Figure 3 and measure each of the voltages noted within Figure 3 with the switch on and off. Also measure the component voltages with the switch both on and off. Record all of these results in a table. Results for this step can be found in Table 2. Using the voltage measurements, we can find the current for the LED using our measured values of resistances in Ohm's Law. The circuit in the "switch on" state can be seen in Image 1.
 
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure3.png)Figure 3
-
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9591.jpg) Image 1
-
 Step 3: Build the circuit in Figure 4 and measure the voltages of the test points and component voltages, taking voltage measurements for both the switch on and off. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. The circuit in the "switch off" state can be seen in Image 2.
-
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure4.png) Figure 4
-
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9589.jpg) Image 2
 
 Step 4: Build the circuit in Figure 5 and adjust the potentiometer to have a dim LED, a midpoint 1, midpoint 2, and bright LED. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the LED and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values. The circuit in the "dim LED" state can be seen in Image 3.
 
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure5.png) Figure 5
-
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9588.jpg) Image 3
-
 Step 5: Build the circuit in Figure 5 and adjust the potentiometer to have a slow motor, a midpoint 1, midpoint 2, and fast motor. Measure the voltages of the test points and component voltages using each of the potentiometer set points. Record the measurements in a table. Using the measured voltage values, calculate the current through the motor and R2 using Ohm's Law. Create a graph to depict the current differences, as well as a graph for different voltage values. The circuit in the "fast motor" state can be seen in Image 4.
-
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/figure6.png) Figure 6
-
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%203%20Photos/IMG_9590.jpg) Image 4
 
 
 ## Test Results
@@ -53,6 +37,14 @@ Schematic 1 Circuits Voltage Drops
 | 270 | 264.3 |
 | 1000 | 996 |
 | 2.2 | 2.7 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 **Part 1, Table 2**
 
