@@ -10,8 +10,8 @@ The purpose of this lab is to learn how to build circuits using operational ampl
 - Digital Multimeter 
 - Function Generator 
 - Oscilloscope 
-- Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, two 68 kΩ, 150 kΩ, 270 kΩ, 330 kΩ, 1.5 MΩ 
-- Capacitors: 1nF and 100 nF 
+- 9 Resistors (1 kΩ, 4.7 kΩ, 8.2 kΩ, two 68 kΩ, 150 kΩ, 270 kΩ, 330 kΩ, 1.5 MΩ)
+- 2 Capacitors (1nF and 100 nF) 
 - LM741 Op Amp 
 - 1 kΩ trimmer potentiometer
 ## Methods
@@ -31,24 +31,34 @@ Step 5: Build the circuit in Figure 5 and adjust the potentiometer to have a slo
 
 **Part 1, Table 1**
 
-Schematic 1 Circuits Voltage Drops
-| Resistor Nominal Value (ohms) | Actual Value (ohms) |
+Measure Resistor and Capacitor Values
+| Resistor/Capacitor Expected Value | Measured Value |
 | ------------- | ------------- |
-| 270 | 264.3 |
-| 1000 | 996 |
-| 2.2 | 2.7 |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Potentiometer: 10k |  |
+| 1 kΩ | 933 Ω |
+| 4.7 kΩ | 4.69 kΩ |
+| 8.2 kΩ | 8.08 kΩ |
+| 68 kΩ | 67.5 kΩ |
+| 68 kΩ | 66.6 kΩ |
+| 150 kΩ | 147.4 kΩ |
+| 270 kΩ | 266.4 kΩ |
+| 330 kΩ | 334 kΩ |
+| 1.5 mΩ | 1.483 mΩ |
+| 0.1 μF | 0.102 μF |
+| 1 nF | 1.35 nF |
 
 **Part 1, Table 2**
 
-Measurements in a circuit with an LED directly connected to a switch
+Vi vs. Vo with Potentiometer
+| Vin (V) | Vout (V) |
+| ------------- | ------------- |
+| -15.01 | 14.24 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 | Test Point | Voltage - Switch On | Voltage - Switch Off |
 | ------------- | ------------- | ------------- |
 | T2 | 1.96 V | 4.98 V |
