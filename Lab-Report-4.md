@@ -16,7 +16,19 @@ The purpose of this lab is to learn how to build circuits using operational ampl
 - 1 kΩ trimmer potentiometer
 ## Methods
 
-Step 1: 
+Step 1: Measure and verify resistor and capacitor values are within tolerance.
+
+Step 2: Construct the unity gain inverting op amp circuit in image _. Using the potentiometer, collect data for Vout when changing Vin 9 for 9 different values. Record in a table and use a graph to compare expected values vs. actual values.
+
+Step 3: Construct the moderate gain inverting op amp circuit in image _. Using the function generator, connect Vi, then plot Vi vs. Vo. using channel 1 and 2 in the oscilloscope to calculate the gain of the circuit using the measured and known values.
+
+Step 4: Construct the high gain inverting op amp circuit in image _. Again, using the function generator, connect Vi, and plot Vi vs. Vo. using channel 1 and 2 of the oscilloscope to calculate the gain of the circuit using the measured and known values.
+
+Step 5: Construct the voltage follower in image _. Connect Vi to the function generator and plot Vi vs. Vo in channel 1 and 2 of the oscilloscope. Calculate the gain of the circuit, then change frequency to find the limiting frequency of the op amp.
+
+Step 6: Construct the integrating op amp circuit in image _. Connect Vi to the function generator and observe the behavior of the sine, square, and triangle waves. Observe if any changes occur when changing frequency or voltage. 
+
+Step 7: Construct the differentiating op amp circuit in image _. Again, connect Vi to the function generator and observe the behavior of the sine, square, and triangle waves. Observe if any changes occur when changing frequency or voltage. 
 
 ## Test Results
 
@@ -84,13 +96,13 @@ Gain: 0.256 V / 0.232 V = 1.1
 
 ## Discussion
 
-Part 1 Discussion 1:
+Part 1 Discussion 1: Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain. 
 
-Part 1 Discussion 2:
+Part 1 Discussion 2: Comment on the limits of op-amp circuits with respect to maximum output voltage. 
 
-Part 1 Discussion 3:
+Part 1 Discussion 3: Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance? 
 
-Part 2 Discussion 1:
+Part 2 Discussion 1: Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
 
 
 ## Conclusion
