@@ -21,18 +21,25 @@ Step 1: Download the Arduino IDE software from the Arduino website.
 Step 2: We connected the Arduino UNO to our computer, then opened the Arduino IDE program. We then made sure the program was connected to the board and correct COM port. 
 
 Step 3: Assemble the circuit in the Part 1 schematic, which is also pictured in the Part 1 photo. Download and open the Blink program for the LED. Initiate the Blink program to causing the LED to blink. Adjust the program code to a value just when the LED seems to stop blinking.
+
 Part 1 schematic: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/part1.png)
+
 Part 1 photo: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/IMG_0122.jpg)
 
 Step 4: Assemble the Part 2 schematic, also pictured in Part 2 photo, using the potentiometer. Download and open the Analog Read Serial program. Run the program with the circuit connected and use the serial monitor tool to observe the program operation and turn the potentiometer to ensure correct function of the program. Observe how the potentiometer values effect the brightness of the LED. 
+
 Part 2 schematic: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/part2.png)
+
 Part 2 photo: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/IMG_0124.jpg)
 
 Step 5: Assemble the Part 3 schematic, pictured in Part 3 photo, replacing the potentiometer from Step 4 with a photo resistor. Using the same program as step 4, use the serial monitor to observe how the value changes when the photoresistor is subjected to bright lights versus being covered. Edit the code to include if-else statements to only turn on the LED when below a certain brightness.
+
 Part 3 schematic: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/part3.png)
+
 Part 3 photo: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/IMG_0126.jpg)
 
 Step 5: Assemble the Part 4 schematic. Still using the code from part 3, change the program to use a map function to read and write the voltage from the potentiometer. Connect the oscilloscope to the LED and monitor the function of the potentiometer when the potentiometer knob is turned and observe the brightness of the LED.
+
 Part 4 schematic: ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%205%20Photos/part4.png)
 
 
