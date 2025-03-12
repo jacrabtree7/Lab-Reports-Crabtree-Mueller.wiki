@@ -1,10 +1,10 @@
-# Labratory Report for Lab 6 of BAE305 Spring 2025
+# Laboratory Report for Lab 6 of BAE305 Spring 2025
 ## Lab 6 - Moving with Purpose: Sense and Sensibility
 - 3/5/2025
 - Jacob Crabtree and Rianna Mueller
 ## Project Summary
 
-This lab explores using ultrasonic sensors with Arduino to create a collision-avoidance system for a robot. Ultrasonic sensors measure distance by emitting sound waves and timing how long it takes for the echo to return. We examined how Arduino processes sensor signals and used an H-Bridge to control the robot’s motors, adjusting both speed and direction. By combining these components, we aimed to develop a robot capable of detecting and avoiding obstacles autonomously. This project helped us understand how sensors and actuators work together to enable real-time decision-making in robots.
+This lab explores using ultrasonic sensors with Arduino to create a collision-avoidance system. Ultrasonic sensors measure distance by emitting sound waves and timing how long it takes for the echo to return. We examined how Arduino processes sensor signals and used an H-Bridge to control the motors, adjusting both speed and direction. By combining these components, we aimed to develop a circuit capable of detecting and avoiding obstacles autonomously. This project helped us understand how sensors and actuators work together to enable real-time decision-making in robots.
 
 ## Materials and Equipment
 
@@ -16,7 +16,11 @@ This lab explores using ultrasonic sensors with Arduino to create a collision-av
 
 ## Methods
 
-
+Photo : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/IMG_4252.JPG)
+Part 1 Schematic : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/figure1.png)
+Part 2 Schematic : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/figure2.png)
+Part 1 Schematic Source : "https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-3b-distance-sensor"
+Part 2 Schematic Source : "https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot"
 
 
 
@@ -346,12 +350,208 @@ This code is the exact same as the code in part 2 except the string "distance" h
 
 
 **Part 4 Code:**
+```cpp
 
+const int AIN1 = 13;
+const int AIN2 = 12;
+const int PWMA = 11;
 
+const int PWMB = 10;
+const int BIN2 = 9;
+const int BIN1 = 8;
+
+int switchPin = 7;
+
+const int driveTime = 20;
+
+const int turnTime = 8;
+const int trigPin = 6;
+const int echoPin = 7;
+
+float duration, distance;
+
+String botDirection;
+String speed;
+
+void setup()
+{
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+  pinMode(switchPin, INPUT_PULLUP);
+
+  pinMode(AIN1, OUTPUT);
+  pinMode(AIN2, OUTPUT);
+  pinMode(PWMA, OUTPUT);
+
+  pinMode(BIN1, OUTPUT);
+  pinMode(BIN2, OUTPUT);
+  pinMode(PWMB, OUTPUT);
+
+  Serial.begin(9600);
+
+  Serial.println("Enter a direction followed by a speed setting.");
+  Serial.println("f = forward, b = backward, r = turn right, l = turn left");
+  Serial.println("Example command: f l");
+}
+
+void loop()
+{
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  duration = pulseIn(echoPin, HIGH);
+  distance = (duration * .0343) / 2;
+  Serial.print("Distance: ");
+  Serial.println(distance);
+  delay(100);
+
+  if (distance > 10)
+  {
+    if (Serial.available() > 0)
+    {
+      botDirection = Serial.readStringUntil(' ');
+      speed = Serial.readStringUntil('\n');
+
+      Serial.print(botDirection);
+      Serial.print(" ");
+      Serial.println(speed);
+
+      if (botDirection == "f")
+      {
+        if (speed == "h")
+        {
+          rightMotor(255);
+          leftMotor(255);
+        }
+        else if (speed == "m")
+        {
+          rightMotor(175);
+          leftMotor(175);
+        }
+        else if (speed == "l")
+        {
+          rightMotor(50);
+          leftMotor(50);
+        }
+      }
+      else if (botDirection == "b")
+      {
+        if (speed == "h")
+        {
+          rightMotor(-255);
+          leftMotor(-255);
+        }
+        else if (speed == "m")
+        {
+          rightMotor(-175);
+          leftMotor(-175);
+        }
+        else if (speed == "l")
+        {
+          rightMotor(-50);
+          leftMotor(-50);
+        }
+      }
+      else if (botDirection == "r")
+      {
+        if (speed == "h")
+        {
+          rightMotor(-255);
+          leftMotor(200);
+        }
+        else if (speed == "m")
+        {
+          rightMotor(-175);
+          leftMotor(150);
+        }
+        else if (speed == "l")
+        {
+          rightMotor(-50);
+          leftMotor(20);
+        }
+      }
+      else if (botDirection == "l")
+      {
+        if (speed == "h")
+        {
+          rightMotor(200);
+          leftMotor(-255);
+        }
+        else if (speed == "m")
+        {
+          rightMotor(150);
+          leftMotor(-175);
+        }
+        else if (speed == "l")
+        {
+          rightMotor(30);
+          leftMotor(-50);
+        }
+      }
+      else
+      {
+        rightMotor(0);
+        leftMotor(0);
+      }
+    }
+  }
+  else
+  {
+    rightMotor(0);
+    leftMotor(0);
+  }
+}
+
+void rightMotor(int motorSpeed)
+{
+  if (motorSpeed > 0)
+  {
+    digitalWrite(AIN1, HIGH);
+    digitalWrite(AIN2, LOW);
+  }
+  else if (motorSpeed < 0)
+  {
+    digitalWrite(AIN1, LOW);
+    digitalWrite(AIN2, HIGH);
+  }
+  else
+  {
+    digitalWrite(AIN1, LOW);
+    digitalWrite(AIN2, LOW);
+  }
+  analogWrite(PWMA, abs(motorSpeed));
+}
+
+void leftMotor(int motorSpeed)
+{
+  if (motorSpeed > 0)
+  {
+    digitalWrite(BIN1, HIGH);
+    digitalWrite(BIN2, LOW);
+  }
+  else if (motorSpeed < 0)
+  {
+    digitalWrite(BIN1, LOW);
+    digitalWrite(BIN2, HIGH);
+  }
+  else
+  {
+    digitalWrite(BIN1, LOW);
+    digitalWrite(BIN2, LOW);
+  }
+  analogWrite(PWMB, abs(motorSpeed));
+}
+```
+
+This code is the same as part 3, except for the code from part 1 has been added. The addition of the part 1 allows for the distance to read by the sonar as explained in the explanation for the part 1 code. The only other change is that the condition for the parent statement driving the motors has been changed to "distance > 10". This means that the motors will only spin if the ultrasonic sensor detects a distance greater than 10 cm. If the distance were to drop below 10 cm, the motors would stop due to the else condition.
 
 ## Discussion
 
 
+
 ## Conclusion
 
-This lab provided hands-on experience in building a circuit that can avoid collisions using ultrasonic sensors and motor control. We successfully connected the sensor data to the motor system, allowing the robot to detect obstacles and change direction according to user inputs. The project reinforced our understanding of sensor integration and motor control within a robotic system. It also demonstrated the importance of real-time feedback and processing for autonomous navigation in robotics.
+This lab provided hands-on experience in building a circuit that can avoid collisions using ultrasonic sensors and motor control. We successfully connected the sensor data to the motor system, allowing the circuit to detect obstacles and change direction according to user inputs. The project reinforced our understanding of sensor integration and motor control within a robotic system. It also demonstrated the importance of real-time feedback and processing for autonomous navigation in robotics.
