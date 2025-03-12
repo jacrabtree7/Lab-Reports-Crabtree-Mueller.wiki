@@ -550,7 +550,11 @@ This code is the same as part 3, except for the code from part 1 has been added.
 
 ## Discussion
 
+Part 1 Discussion a: The resolution of the system was 0.01 cm.
 
+Part 1 Discussion b: We were able to get the sonar to reliably detect differences of 1 millimeters.
+
+Part 2 Discussion a : We found the minimum pwm signal for the motor to spin to be 25. This correlates to a speed of roughly 15 rpm.
 
 ## Conclusion
 
