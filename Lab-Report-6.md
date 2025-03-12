@@ -17,9 +17,13 @@ This lab explores using ultrasonic sensors with Arduino to create a collision-av
 ## Methods
 
 Photo : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/IMG_4252.JPG)
+
 Part 1 Schematic : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/figure1.png)
+
 Part 2 Schematic : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/figure2.png)
+
 Part 1 Schematic Source : "https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-3b-distance-sensor"
+
 Part 2 Schematic Source : "https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot"
 
 
