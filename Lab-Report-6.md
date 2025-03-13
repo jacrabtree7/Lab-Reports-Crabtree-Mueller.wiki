@@ -32,6 +32,8 @@ Part 2 Schematic Source : "https://learn.sparkfun.com/tutorials/sparkfun-invento
 
 Step 4: Copy the remote-controlled robot code from the Arduino website into the Arduino IDE program. Modify the code to move the motors at 3 different speeds. Also, make the motors move forward, backward, left, and right. 
 
+Source: https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot
+
 Step 5: Using the code from the previous step, program the motors to stop when the distance sensor measures an object less than 10 cm away.
 
 Photo : ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20Report%206%20Photos/IMG_4252.JPG)
