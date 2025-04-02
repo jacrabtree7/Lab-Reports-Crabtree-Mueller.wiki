@@ -22,9 +22,15 @@ This lab explores a simple and accessible method for developing mobile applicati
 
 Step 1: 
 
+photo of built circuit
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1309.jpeg)
 
 
 Step 2: 
+
+figure for bluetooth circuit
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/figure2lab8.png)
+Figure 1. HC-05 Wiring Diagram (http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino)
 
 
 
@@ -43,6 +49,232 @@ Step 5:
 ## Test Results
 
 **Part 2 Code:**
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1314.jpeg)
+
+The program begins by initializing three global variables: BaudRate is set to "9600" for serial communication, OpenSer is a boolean variable that tracks whether the serial connection is open, and dataFromArduino stores incoming data from the Arduino, initialized as "0". When the Open_Ser button is clicked, the app initializes the serial communication using the specified baud rate and attempts to open the connection. If successful, the CommStatus background color is set to green, indicating an active connection. Additionally, a timer-driven function, ReadFromArduino, continuously checks for incoming data from the Arduino. If the serial connection is open, it reads the data, updates the dataFromArduino variable, and displays the received value in the LabelDataArduino text field. If the connection is lost, the app changes the background color of CommStatus to indicate disconnection.
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1315.jpeg)
+
+This code has a function that sets the list picker element to the given text string before the list picker is picked. These elements are what the user will see and be able to select when the click on the dropdown menu. Each string represents a different setting for the car, with the first letter representing direction and the second letter representing speed. For this section we did not use the Bluetooth function, so the lower block section can be ignored. However, for the block to the right, the Bluetooth call was originally replaced with a serial call. This function would then set the text of the list picker to the text selection from the user and then relay that text using serial communication.
+
+**Part 3 Code**
+```cpp
+const int AIN1 = 13;
+const int AIN2 = 12;
+const int PWMA = 11;
+
+const int PWMB = 10;
+const int BIN2 = 9;
+const int BIN1 = 8;
+
+int switchPin = 7;
+
+const int driveTime = 20;
+
+const int turnTime = 8;
+
+String botDirection;
+String speed;
+
+void setup() {
+  pinMode(switchPin, INPUT_PULLUP);
+
+  pinMode(AIN1, OUTPUT);
+  pinMode(AIN2, OUTPUT);
+  pinMode(PWMA, OUTPUT);
+
+  pinMode(BIN1, OUTPUT);
+  pinMode(BIN2, OUTPUT);
+  pinMode(PWMB, OUTPUT);
+
+  Serial.begin(9600);
+
+  Serial.println("Enter a direction followed by a speed setting.");
+  Serial.println("f = forward, b = backward, r = turn right, l = turn left");
+  Serial.println("Example command: f l");
+}
+
+void loop() {
+  if (digitalRead(7) == LOW) {
+    if (Serial.available() > 0) {
+      botDirection = Serial.readStringUntil(' ');
+      speed = Serial.readStringUntil('\n');
+
+      Serial.print(botDirection);
+      Serial.print(" ");
+      Serial.println(speed);
+
+      if (botDirection == "f") {
+        if (speed == "h") {
+          rightMotor(255);
+          leftMotor(255);
+        }
+        else if (speed == "m") {
+          rightMotor(175);
+          leftMotor(175);
+        }
+        else if (speed == "l") {
+          rightMotor(50);
+          leftMotor(50);
+        }
+      } 
+      else if (botDirection == "b") {
+        if (speed == "h") {
+          rightMotor(-255);
+          leftMotor(-255);
+        }
+        else if (speed == "m") {
+          rightMotor(-175);
+          leftMotor(-175);
+        }
+        else if (speed == "l") {
+          rightMotor(-50);
+          leftMotor(-50);
+        }
+      } 
+      else if (botDirection == "r") {
+        if (speed == "h") {
+          rightMotor(-255);
+          leftMotor(200);
+        }
+        else if (speed == "m") {
+          rightMotor(-175);
+          leftMotor(150);
+        }
+        else if (speed == "l") {
+          rightMotor(-50);
+          leftMotor(20);
+        }
+      } 
+      else if (botDirection == "l") {
+        if (speed == "h") {
+          rightMotor(200);
+          leftMotor(-255);
+        }
+        else if (speed == "m") {
+          rightMotor(150);
+          leftMotor(-175);
+        }
+        else if (speed == "l") {
+          rightMotor(30);
+          leftMotor(-50);
+        }
+      } 
+      else {
+        rightMotor(0);
+        leftMotor(0);
+      }
+    }
+  } 
+  else {
+    rightMotor(0);
+    leftMotor(0);
+  }
+}
+
+void rightMotor(int motorSpeed) {
+  if (motorSpeed > 0) {
+    digitalWrite(AIN1, HIGH);
+    digitalWrite(AIN2, LOW);
+  } 
+  else if (motorSpeed < 0) {
+    digitalWrite(AIN1, LOW);
+    digitalWrite(AIN2, HIGH);
+  } 
+  else {
+    digitalWrite(AIN1, LOW);
+    digitalWrite(AIN2, LOW);
+  }
+  analogWrite(PWMA, abs(motorSpeed));
+}
+
+void leftMotor(int motorSpeed) {
+  if (motorSpeed > 0) {
+    digitalWrite(BIN1, HIGH);
+    digitalWrite(BIN2, LOW);
+  } 
+  else if (motorSpeed < 0) {
+    digitalWrite(BIN1, LOW);
+    digitalWrite(BIN2, HIGH);
+  } 
+  else {
+    digitalWrite(BIN1, LOW);
+    digitalWrite(BIN2, LOW);
+  }
+  analogWrite(PWMB, abs(motorSpeed));
+}
+```
+This Arduino code enables a robot car to be controlled via serial commands, such as those sent from a Bluetooth-connected mobile app. The robot responds to user inputs specifying direction (f for forward, b for backward, r for right, and l for left) and speed (h for high, m for medium, and l for low). It processes these commands and adjusts motor speeds accordingly using PWM signals. A switch pin is used as a safety feature, preventing movement unless activated. The code provides a simple yet effective way to control the robot wirelessly. The code below was added in order to add Bluetooth functionality.
+
+```cpp
+#include <SoftwareSerial.h>
+SoftwareSerial mySerial(2,3);
+const byte numChars=16;
+char recievedChars[numChars];
+char tempChars[numChars];
+char botDir[2] = {0};  // Char type variable for the direction of the robot
+int botSpeed = 0;      // Stores the speed of the whole robot
+boolean newData = false;
+
+recvWithEndMarker();
+if (newData == true)
+{
+    strcpy(tempChars, receivedChars);
+    parseData();
+    botDirection = botDir;
+    motorSpeed = botSpeed;
+    newData = false;
+    Serial.println(botDirection);
+    Serial.println(motorSpeed);
+}
+
+void recvWithEndMarker() {
+    static byte ndx = 0;
+    char endMarker = '\n';
+    char rc;
+  
+    while (Serial.available() > 0 && newData == false) {
+        rc = Serial.read();
+        if (rc != endMarker) {
+            receivedChars[ndx] = rc;
+            ndx++;
+            if (ndx >= numChars) {
+                ndx = numChars - 1;
+            }
+        }
+        else {
+            receivedChars[ndx] = '\0'; // Terminate the string
+            ndx = 0;
+            newData = true;
+        }
+    }
+}
+
+void parseData() {
+    char * strtokIndx; 
+    strtokIndx = strtok(tempChars, ","); // Get the first part of the string
+    strcpy(botDir, strtokIndx);          // Copy it to botDir
+
+    strtokIndx = strtok(NULL, ","); // Get the next part of the string
+    botSpeed = atoi(strtokIndx);    // Convert to an integer
+}
+```
+The first section defines key global variables for controlling the robot. The botDir array stores the robot's movement direction, while botSpeed holds its speed value. The boolean newData tracks whether fresh serial data has been received. These variables help process commands sent from the mobile app via Bluetooth. Inside the main loop, recvWithEndMarker() is called to check for new serial data. If data is received, it is copied into a temporary buffer and passed to parseData() for extraction. The robot's direction and speed are updated accordingly, and newData is reset. The updated values are then printed to the serial monitor for debugging. This ensures the robot processes only the latest commands. The recvWithEndMarker() function reads characters from the serial buffer until a newline character ('\n') signals the end of a command. It stores the characters in an array, ensuring proper message handling while preventing buffer overflows. Once a full command is received, newData is set to true. The parseData() function extracts movement instructions from the received command. It splits the string into two parts: botDir for direction and botSpeed for speed. The speed value is converted from a string to an integer for accurate control. This function ensures the robot can interpret and execute commands properly. This code was sourced from "https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/RobotSerialRC_BLU_Complete.ino"
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/figure8.png)
+
+This App Inventor code facilitates Bluetooth connections, adjusting to Android API level variations. Initialization (Screen1.Initialize): It first checks the Android API level. For API 31 and above, it requests BluetoothConnect permission; for lower levels, it directly populates the Bluetooth device list. It also verifies if permissions were previously granted using TinyDB, populating the list if so. Permission Handling (Screen1.PermissionGranted): Upon granting BluetoothConnect, it proceeds to request BluetoothScan if needed. Subsequently, it updates the device list and stores the granted permission status in TinyDB. Connection (BluetoothPicker.AfterPicking): When a user selects a device from the list, it initiates a connection and updates a status label to "Connected" with a green background. This code was sourced from "Lab 8 - There is an App for That".
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1315.jpeg)
+
+This code was used with the code above and was supposed to send the text selection from the list picker to the Arduino. However, this did not work.
+
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1310.jpeg)
+
+This image shows our app working on the android phone.
+
+
 
 
 ## Discussion
