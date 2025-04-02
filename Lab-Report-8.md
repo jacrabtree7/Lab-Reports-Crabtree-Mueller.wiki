@@ -27,7 +27,7 @@ Photo 1:
 
 Step 2: Open the App Inventor 2 online. Create a new project and within the designer section insert a button for communications, a label to display connection status, and a list picker for any robot movement or speed. Within connectivity, add a serial component and from sensors, add a clock.
 
-Step 3: Switch to the blocks section and place the blocks shown in the Part 2 code section of Test Results. Build the app and use the QR code to install it on an Android OS with the MIT A2 Companion App. Connect the phone using a USB cable, and use the battery pack to power the breadboard.
+Step 3: Switch to the blocks section and place the blocks shown in the photo 2 and photo 3. Build the app and use the QR code to install it on an Android OS with the MIT A2 Companion App. Connect the phone using a USB cable, and use the battery pack to power the breadboard.
 
 Step 4: Connect the HC-05 Bluetooth Module as shown in the bluetooth circuit figure below. Modify the Arduino IDE code to receive data and save it, and upload the code to the Arduino.
 
@@ -37,7 +37,7 @@ Figure 1. HC-05 Wiring Diagram (http://exploreembedded.com/wiki/Setting_up_Bluet
 
 Step 5: Edit the previous app, using the designer section. Add a BluetoothClient from the connectivity section, in order to connect to the circuit via bluetooth. Add a listpicker from the user interface section, so we can select our bluetooth device. Add a label to show the status of the bluetooth connection. 
 
-Step 6: Download the GetApiLevel file and import the extension, adding the file to the app as an object. Add a TinyDB object from the storage section. Go to the blocks section and add the blocks shown in part 
+Step 6: Download the GetApiLevel file and import the extension, adding the file to the app as an object. Add a TinyDB object from the storage section. Go to the blocks section and add the blocks shown in photo 4 and photo 5. Test the code until it works.
 
 
 
