@@ -52,7 +52,7 @@ This code is designed to measure distance using an ultrasonic sensor with an Ard
 
 ## Discussion
 
-Part 1 Discussion: The minimum speed to move the complete car is 60 rpm.
+Part 1 Discussion: The minimum speed to move the complete car is 60, which equivalates to about 36 rpm. 
 
 ## Conclusion
 
