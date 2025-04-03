@@ -39,7 +39,7 @@ Step 5: Edit the previous app, using the designer section. Add a BluetoothClient
 
 Step 6: Download the GetApiLevel file and import the extension, adding the file to the app as an object. Add a TinyDB object from the storage section. Go to the blocks section and add the blocks shown in photo 4 and photo 5. Test the code until it works.
 
-![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/CRABMULE_copy.aia)
+(https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/CRABMULE_copy.aia)
 Link to .aia file
 
 ## Test Results
