@@ -22,7 +22,7 @@ Step 2: Open the code used in lab 8,  and include the library. Define setpoint, 
 Photo 1:
 ![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1309.jpeg)
 
-Step 3: Now, input a function to make the robot move forward and backward depending on the distance away from an object. Use Kp, Ki, and Kd to tune the robot. 
+Step 3: Now, input a function to make the robot move forward and backward depending on the distance away from an object. Use Kp, Ki, and Kd to tune the robot. Ensure smooth movement.
 
 Step 4: Stop here. Cannot do Part 3 of the lab as it involves materials we do not have.
 
