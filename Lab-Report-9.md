@@ -282,6 +282,13 @@ The output value is constrained and scaled to motor speed using constrain(output
 
 ## Discussion
 
+his lab provided practical insight into how PID controllers can be used to maintain a set distance in a real-time control system. We implemented a PID controller on an Arduino to adjust the speed of a robot based on distance measurements from an ultrasonic sensor. The measured distance was assigned to the measurement variable, and the controller calculated an output to reduce the error between this value and the setpoint. This output was scaled and applied to the motors as PWM signals, controlling both direction and speed.
+
+We observed that the proportional term (Kp) gave fast response but caused overshooting when set too high. Adding an integral term (Ki) improved accuracy by correcting steady-state error, though too much caused oscillation. The derivative term (Kd) was not used, as the system had enough natural damping. The REVERSE control direction ensured that the robot slowed down as it approached the wall.
+
+Overall, we learned how each PID component influences system behavior and how tuning these parameters affects stability and accuracy in a real-world control task.
+
+
 
 ## Conclusion
 This lab successfully demonstrated how a PID controller can be used to manage a robot’s position relative to an object using feedback from an ultrasonic sensor. By tuning the proportional, integral, and derivative gains, the robot was able to maintain a steady distance from the wall with improved stability and responsiveness. This experiment highlighted the importance of feedback control in robotics and provided hands-on experience with one of the most common control strategies used in both academic and industrial settings.
