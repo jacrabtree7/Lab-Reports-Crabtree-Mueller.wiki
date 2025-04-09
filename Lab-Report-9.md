@@ -15,6 +15,14 @@ In this lab, we are going to implement a control system that allows a mobile rob
 
 ## Methods
 
+Step 1: Open up Arduino IDE. Open the library manager and install the PID_v2 library.
+
+Step 2: Open the code used in lab 8,  and include the library. Define setpoint, measurement, output, Kp, Ki, and Kd variables as type double. Create a PID instance. Initiate the PID, then run the PID. Input the setpoint, measurement, and output values to the serial port. Run the code to ensure the robot created in lab 8 moves.
+
+Step 3: Now, input a function to make the robot move forward and backward depending on the distance away from an object. Use Kp, Ki, and Kd to tune the robot. 
+
+Step 4: Stop here. Cannot do Part 3 of the lab as it involves materials we do not have.
+
 
 
 ## Test Results
@@ -282,7 +290,7 @@ The output value is constrained and scaled to motor speed using constrain(output
 
 ## Discussion
 
-his lab provided practical insight into how PID controllers can be used to maintain a set distance in a real-time control system. We implemented a PID controller on an Arduino to adjust the speed of a robot based on distance measurements from an ultrasonic sensor. The measured distance was assigned to the measurement variable, and the controller calculated an output to reduce the error between this value and the setpoint. This output was scaled and applied to the motors as PWM signals, controlling both direction and speed.
+This lab provided practical insight into how PID controllers can be used to maintain a set distance in a real-time control system. We implemented a PID controller on an Arduino to adjust the speed of a robot based on distance measurements from an ultrasonic sensor. The measured distance was assigned to the measurement variable, and the controller calculated an output to reduce the error between this value and the setpoint. This output was scaled and applied to the motors as PWM signals, controlling both direction and speed.
 
 We observed that the proportional term (Kp) gave fast response but caused overshooting when set too high. Adding an integral term (Ki) improved accuracy by correcting steady-state error, though too much caused oscillation. The derivative term (Kd) was not used, as the system had enough natural damping. The REVERSE control direction ensured that the robot slowed down as it approached the wall.
 
