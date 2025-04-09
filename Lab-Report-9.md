@@ -17,7 +17,10 @@ In this lab, we are going to implement a control system that allows a mobile rob
 
 Step 1: Open up Arduino IDE. Open the library manager and install the PID_v2 library.
 
-Step 2: Open the code used in lab 8,  and include the library. Define setpoint, measurement, output, Kp, Ki, and Kd variables as type double. Create a PID instance. Initiate the PID, then run the PID. Input the setpoint, measurement, and output values to the serial port. Run the code to ensure the robot created in lab 8 moves.
+Step 2: Open the code used in lab 8,  and include the library. Define setpoint, measurement, output, Kp, Ki, and Kd variables as type double. Create a PID instance. Initiate the PID, then run the PID. Input the setpoint, measurement, and output values to the serial port. Run the code to ensure the robot created in lab 8 and pictured in Photo 1 moves.
+
+Photo 1:
+![](https://github.com/jacrabtree7/Lab-Reports-Crabtree-Mueller/blob/main/Lab%20Reports/Lab%20report%208%20Photos/IMG_1309.jpeg)
 
 Step 3: Now, input a function to make the robot move forward and backward depending on the distance away from an object. Use Kp, Ki, and Kd to tune the robot. 
 
